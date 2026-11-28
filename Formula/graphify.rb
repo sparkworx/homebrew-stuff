@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/0b/f7/2129f3b1781825a37395b5d4ba6ce198393888a2d8801b44ba41f3ae1f6d/graphifyy-0.9.121.tar.gz"
-  sha256 "5e3eed9abec91a17d5f02896432357e72d76b2ebff280ed077183c70cb4d3833"
+  url "https://files.pythonhosted.org/packages/94/59/e781a967618a4596484ab89676fe979d8752ad1e6ba7723d326d07332a85/graphifyy-0.9.122.tar.gz"
+  sha256 "c1f9a424470b9415f14d3b4afa28f8d94663e3656d8f797dbaaf82ac591b3e16"
   license "MIT"
 
   livecheck do
@@ -1266,8 +1266,8 @@ class Graphify < Formula
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz"
-    sha256 "a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620"
+    url "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz"
+    sha256 "b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"
   end
 
   def install
