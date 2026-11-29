@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/94/59/e781a967618a4596484ab89676fe979d8752ad1e6ba7723d326d07332a85/graphifyy-0.9.122.tar.gz"
-  sha256 "c1f9a424470b9415f14d3b4afa28f8d94663e3656d8f797dbaaf82ac591b3e16"
+  url "https://files.pythonhosted.org/packages/ff/f7/4e28c52b55a2eda82f5d6a77baded93c537bb22facbc2cd010e1ec7ebbfb/graphifyy-0.9.123.tar.gz"
+  sha256 "e98aaa0ea602a5026071ef5d72776c5fa702eba7184ed6f74bcac4364b977799"
   license "MIT"
 
   livecheck do
