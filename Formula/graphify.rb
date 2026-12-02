@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/0c/00/8f5195918c6cf8845c3f7c098e4587c3072ef9ed74aeaa61096829e6aa2c/graphifyy-0.9.124.tar.gz"
-  sha256 "61f880a73fe3ab747cceb46f7680c37b55b92ee04e1ddb14acba9e14cdbff3d6"
+  url "https://files.pythonhosted.org/packages/dd/ab/77d081451c211688e0564e64b5f5d5e8c3724ea07b608022c7c3b9ef370c/graphifyy-0.9.125.tar.gz"
+  sha256 "0f3ddf1fb102f4ea70954b84e7626fac03ea67312dec574a200b7d238ca54ec9"
   license "MIT"
 
   livecheck do
@@ -26,8 +26,8 @@ class Graphify < Formula
   end
 
   resource "anthropic" do
-    url "https://files.pythonhosted.org/packages/cb/8f/8c846733586b5854c1370b19cf62e3420dde9622f2c1b7107a53100740bb/anthropic-2.15.0.tar.gz"
-    sha256 "fb9ae93fe9ff88ae495189ebbe5097837823d95444178ef31535527051f76fb4"
+    url "https://files.pythonhosted.org/packages/e1/59/01a1d6c753dad07b2f977e39002f6ada598f3b677dbfdc1f2c8606b5118a/anthropic-2.16.0.tar.gz"
+    sha256 "c6386ded247ae56db35e34a3d828229cf07847934f1cbdc7dbb696b2944b4510"
   end
 
   resource "anyio" do
@@ -76,17 +76,17 @@ class Graphify < Formula
     end
 
     on_macos do
-      url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-      sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+      url "https://files.pythonhosted.org/packages/11/47/8efef61675188cc7d2c2aa1198510e945f09da25be72865373a39fc6e8d6/cryptography-51.0.0.tar.gz"
+      sha256 "e0de4d4939458eb3e8efac86b398959959930babc6931572792f9ba8e5c5d47d"
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/d9/69/c9bd862c3bf43d6399c433caf002df16e2dffd4be49bdf515cda38038711/cryptography-50.0.2-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
-        sha256 "79def8d059362e7831389ed3be0ecdf58a89386e1271e35dd9f5af84e81bffd0"
+        url "https://files.pythonhosted.org/packages/4e/a8/33552e1cc14fdcea8620834a3559d76284c5a61dd2cb12ae45dc5b6b04ef/cryptography-51.0.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+        sha256 "007677e0c867b98b5c94e1e907a8414deb35df684af772cffde4b02b78e898ee"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/21/69/64cef1f702bf6657e0cc186ed1a2891d50d29fb41586b254e1c07adea261/cryptography-50.0.2-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        sha256 "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2"
+        url "https://files.pythonhosted.org/packages/99/e4/ba5202399aa2235159d532dc519186d11cca5e5a4b6c2968414c7f48b3ed/cryptography-51.0.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        sha256 "d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4"
       end
     end
   end
@@ -152,8 +152,8 @@ class Graphify < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/a2/f9/782171a4e15424c02df5de4bd1beb57363887065c3bc5b58b2086b8ae10f/openai-3.61.0.tar.gz"
-    sha256 "8a43220fd5c0325a2d1bd1dcfc5dd30898313cf6e889dfb57d5467fb000421d0"
+    url "https://files.pythonhosted.org/packages/0e/09/8a37514fb228f011d1f579ee6b43d80444fefbdd73c2927c9f7393f56fe2/openai-3.62.2.tar.gz"
+    sha256 "5e8e1dcfd6155fb045d6405f7c6f915a261fd23b54c08dcf27932074244e1eac"
   end
 
   resource "opentelemetry-api" do
@@ -192,8 +192,8 @@ class Graphify < Formula
   end
 
   resource "rapidfuzz" do
-    url "https://files.pythonhosted.org/packages/18/97/226c43b7b5d957bc3840ed52ea99eed261f99834c4619be7a4742cbaeafa/rapidfuzz-3.14.6.tar.gz"
-    sha256 "e13a8160d017b499ec7a2fa9d0ce1ae2e7377080815785819f966fb235d4eb60"
+    url "https://files.pythonhosted.org/packages/9a/60/4556b7bbb1481b7dd6e74c5d6cade032a50eb9f85e755f006d7d9ab474f0/rapidfuzz-3.14.7.tar.gz"
+    sha256 "a4d1f23f117ba0a74ad0fa68451fe0b823900554231370b9d1e6d5fb2642deec"
   end
 
   resource "referencing" do
