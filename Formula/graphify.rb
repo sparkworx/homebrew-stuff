@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/dd/ab/77d081451c211688e0564e64b5f5d5e8c3724ea07b608022c7c3b9ef370c/graphifyy-0.9.125.tar.gz"
-  sha256 "0f3ddf1fb102f4ea70954b84e7626fac03ea67312dec574a200b7d238ca54ec9"
+  url "https://files.pythonhosted.org/packages/d0/0a/25cb03223697aca260722754e5bd268b6439c75a1dd487c2c35594bb75b4/graphifyy-0.9.130.tar.gz"
+  sha256 "b955cb1d786e69af0026b43dfae8609b460688c61c5a2dece694164b6dc027eb"
   license "MIT"
 
   livecheck do
@@ -26,8 +26,8 @@ class Graphify < Formula
   end
 
   resource "anthropic" do
-    url "https://files.pythonhosted.org/packages/e1/59/01a1d6c753dad07b2f977e39002f6ada598f3b677dbfdc1f2c8606b5118a/anthropic-2.16.0.tar.gz"
-    sha256 "c6386ded247ae56db35e34a3d828229cf07847934f1cbdc7dbb696b2944b4510"
+    url "https://files.pythonhosted.org/packages/94/4d/63250f0ed6aba89f294a62e4a3eca4ee34f62084df32ee28a00b205bebbb/anthropic-2.21.0.tar.gz"
+    sha256 "13c152a918a0e6fb42a0561fa47864634e1a27c5e0a35edcc8de14bba2379f1a"
   end
 
   resource "anyio" do
@@ -76,17 +76,17 @@ class Graphify < Formula
     end
 
     on_macos do
-      url "https://files.pythonhosted.org/packages/11/47/8efef61675188cc7d2c2aa1198510e945f09da25be72865373a39fc6e8d6/cryptography-51.0.0.tar.gz"
-      sha256 "e0de4d4939458eb3e8efac86b398959959930babc6931572792f9ba8e5c5d47d"
+      url "https://files.pythonhosted.org/packages/e5/a7/3c9b78fd33e9c264b88fb9233dba784eb3516c892386b404f93e4cb5c68b/cryptography-51.0.1.tar.gz"
+      sha256 "1f763c5bcb70bd3edcf94ba085ea576de3e1f8ca77703b7c06838a67762d7483"
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/4e/a8/33552e1cc14fdcea8620834a3559d76284c5a61dd2cb12ae45dc5b6b04ef/cryptography-51.0.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
-        sha256 "007677e0c867b98b5c94e1e907a8414deb35df684af772cffde4b02b78e898ee"
+        url "https://files.pythonhosted.org/packages/a7/73/6be5b6f06254e4fbd438a809033da3b59d32211dad3a59b2f7745e7b9fe3/cryptography-51.0.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+        sha256 "51cc4746ce08b4c6eb6d923e2951e020f4caf4f42a9859a9e24a6fa9ca448536"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/99/e4/ba5202399aa2235159d532dc519186d11cca5e5a4b6c2968414c7f48b3ed/cryptography-51.0.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        sha256 "d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4"
+        url "https://files.pythonhosted.org/packages/58/f5/f32332f6ed7c4938c234a69c8a67bb6392fc9923374a7ebc05a405f96d4b/cryptography-51.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        sha256 "aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9"
       end
     end
   end
@@ -102,18 +102,18 @@ class Graphify < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/ae/c2/5ceabefc58023fb8d40d16f35e389d6ce1f0641e07852e20b10a17723ada/httpcore2-2.17.0.tar.gz"
-    sha256 "cf652b1f8e892ada4ab189b395c444ca3afbea4cb9a05f9a8359431228c0d040"
+    url "https://files.pythonhosted.org/packages/5b/0a/1876043c01e3b70e99f7191e7ee27d7814ce78c53bbd45192fe49b4b1f1d/httpcore2-2.18.1.tar.gz"
+    sha256 "102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/65/39/26097287d6ff579ce0e74e5d2e0559bc38cbfe193aa6b816d922ae8ec4c2/httpx2-2.17.0.tar.gz"
-    sha256 "807d9eb393c8d8c20accf33a6a596343dfda6c7cdbcb972ed4163c900dcdf89f"
+    url "https://files.pythonhosted.org/packages/07/34/15ac43ec1628a2528169ae86189ebdfa59bf7987e75fe3060a858f3c0902/httpx2-2.18.1.tar.gz"
+    sha256 "f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6"
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "jiter" do
@@ -152,13 +152,13 @@ class Graphify < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/0e/09/8a37514fb228f011d1f579ee6b43d80444fefbdd73c2927c9f7393f56fe2/openai-3.62.2.tar.gz"
-    sha256 "5e8e1dcfd6155fb045d6405f7c6f915a261fd23b54c08dcf27932074244e1eac"
+    url "https://files.pythonhosted.org/packages/c2/d6/32b74d54f2628c2b89855a2cfd0b04d039c0950eea39ef8b3f5a2d5de2ce/openai-3.71.0.tar.gz"
+    sha256 "073407078c37930ea0c81b73c52f663b8ca606725f4d1faab1200f1859c6e2c4"
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/c1/6f/232335085d0f5b1fd61fcbae1099a2d433ac4d0e5ab5f8423a1a9861a8d8/opentelemetry_api-1.45.3.tar.gz"
-    sha256 "3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5"
+    url "https://files.pythonhosted.org/packages/7d/b0/99de1d44362c8cafb4ea383f28274fd5af2c06ca538983c912e1f9a6ec67/opentelemetry_api-1.46.1.tar.gz"
+    sha256 "070965952c8c5c5fe4784b19c1a413aaa9d4f9e0651bc3cbac4aa8a74888acd9"
   end
 
   resource "pycparser" do
@@ -187,8 +187,8 @@ class Graphify < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "rapidfuzz" do
@@ -202,8 +202,8 @@ class Graphify < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/a2/60/19b5ec2ec57aeebbbe885ef4ee4722e135397b682380ecaf5e17fcbad068/regex-2026.11.30.tar.gz"
-    sha256 "6f40525f29f780b384f85511d83c4be4ae3832ed1a5eb786cc13cf3d62a7fef4"
+    url "https://files.pythonhosted.org/packages/d0/26/2cd27250d7c1734919a02a3a4db7212e4ea3615ccf24109d9f5bc4258692/regex-2026.12.10.tar.gz"
+    sha256 "85c33bab61df950b78b0084d72bd1ef636da68aaab453bd7a9852d3cbdb98c0f"
   end
 
   resource "requests" do
@@ -222,8 +222,8 @@ class Graphify < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/12/c0/eb8c9eec5c0e29ce2a1c4d4654ddfb06c77b52b4db63ab40226198456be6/sse_starlette-3.7.1.tar.gz"
-    sha256 "9a8256e3e80a0fdc8d1dec14f2bb0b3f304c99f23a6d4d26c61ff50145761597"
+    url "https://files.pythonhosted.org/packages/e5/74/65d52700401033bd2a0f230f92d909c66e08057a8adbe910acf5ad77bce0/sse_starlette-4.0.1.tar.gz"
+    sha256 "9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38"
   end
 
   resource "starlette" do
@@ -996,7 +996,7 @@ class Graphify < Formula
   end
 
   resource "tree-sitter-scala" do
-    version "0.26.14"
+    version "0.26.15"
     livecheck do
       url "https://pypi.org/pypi/tree-sitter-scala/json"
       strategy :json do |json|
@@ -1006,22 +1006,22 @@ class Graphify < Formula
 
     on_macos do
       on_arm do
-        url "https://files.pythonhosted.org/packages/e8/05/378005f6a4f7162e33248be9cb013b6c51b7efcc6007cbb4d8a58260a5a3/tree_sitter_scala-0.26.14-cp39-abi3-macosx_11_0_arm64.whl"
-        sha256 "820b26dff692b3b2d8444add0c7fe224cbcc3453df91281955383b01237d6067"
+        url "https://files.pythonhosted.org/packages/18/0d/48a6a7f3f2f8b3eb98d6211ae03e1ff8ffc82aeb97e6295639ec08b94cfa/tree_sitter_scala-0.26.15-cp39-abi3-macosx_11_0_arm64.whl"
+        sha256 "3bc7d02093152de79d4dddabc9c962c7e2708a177d922eee07c094c326e66664"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/1f/e6/2b7ab24fc0fa72916d6d8627b8fc69dcaffae940f8fecc2900a4bad3b887/tree_sitter_scala-0.26.14-cp39-abi3-macosx_10_9_x86_64.whl"
-        sha256 "90b3e25e4936833fdb47b48103df6b526c683f5a3ed5a441f6ec9b41aa4af556"
+        url "https://files.pythonhosted.org/packages/52/e6/feeade88cbe340d23f3a3f0bf63e08c59dbf6edad9a3ea39a50b5452f648/tree_sitter_scala-0.26.15-cp39-abi3-macosx_10_9_x86_64.whl"
+        sha256 "1fe5e4d1c026ab1e1d32009ae0d3d0fb292bed660f145eea3c956af4c9e9faf9"
       end
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/da/6b/7d1656ad8c5c02d2e3fa20a9a50fd44ab4a44a5019e967d8508fe53e8886/tree_sitter_scala-0.26.14-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
-        sha256 "451a8dbcf8cbc25d4314a70967e74fa4462552652c5e94c4bce8167445dfd20e"
+        url "https://files.pythonhosted.org/packages/c5/49/e73733c517396730bc8fa2aa5537d057c217fee31579765e16db946396c7/tree_sitter_scala-0.26.15-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+        sha256 "9c38186fb389e49ea32cfd29fa21bd3adc4a70187e884e7ac523a72d6e467160"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/29/4e/23bc4e9f508b34cd3962d06c115fa6d57c57c1aec85f09ba317dea7bae54/tree_sitter_scala-0.26.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
-        sha256 "16004d303b90454e8e9c3efdad766f033cdc0a3f6a62ee180994063f92d39b37"
+        url "https://files.pythonhosted.org/packages/0c/ec/c82730a05ac025a54088f038e808036fa853c3ae2585670d3f2b029ab57d/tree_sitter_scala-0.26.15-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        sha256 "ec8abf2870550c1358a40aa5e7b31eca3e86fed378790dd5871be0606b06083f"
       end
     end
   end
@@ -1261,13 +1261,13 @@ class Graphify < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz"
-    sha256 "b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"
+    url "https://files.pythonhosted.org/packages/2c/8f/89bff6f7703a2663a234374ee3ae9ec6b99815cb4cfbec2b9f78f781b749/uvicorn-0.58.0.tar.gz"
+    sha256 "fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f"
   end
 
   def install
