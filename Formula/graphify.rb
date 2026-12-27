@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/64/37/3373996ed5a4ca1771bf893c5bd24fce81522663df2a6d47d215148f7097/graphifyy-0.9.133.tar.gz"
-  sha256 "b6d7c3091bcf2a591ab8e66f58972a17c538db0171af3a62124ab1cd5fbe9fdd"
+  url "https://files.pythonhosted.org/packages/77/92/e5fe91a89e4ea5a422868e107f7ab1b34d19cc6ca232cdf4a6f0faab1dfa/graphifyy-0.9.134.tar.gz"
+  sha256 "f2421133ae9a60a57013213501a0ea0f72da9791052446652ab3948b9660e8e5"
   license "MIT"
 
   livecheck do
@@ -202,8 +202,8 @@ class Graphify < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/ea/c3/93184f4accc22cb9d081fc298483da4d2d8be22c546933b423d806fef0e5/regex-2026.12.25.tar.gz"
-    sha256 "2a8f5a70259819ff8c10f2065eb28219e9ae30b2faffd85282203d331636bc4f"
+    url "https://files.pythonhosted.org/packages/45/5d/783e6da8ba6a5b944434423fd853e1eef4ab5bcd645dc8b14db6e2d45ec5/regex-2026.12.28.tar.gz"
+    sha256 "41f106140bdecc9b7bda70c0cfd6ea45e3295ce283e45ca1e4b80788836841cf"
   end
 
   resource "requests" do
@@ -222,8 +222,8 @@ class Graphify < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/58/af/24c17900062dc8707632fa44de66573d6dc587d4fb3fe270a0f74be3c9a2/sse_starlette-4.0.3.tar.gz"
-    sha256 "e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4"
+    url "https://files.pythonhosted.org/packages/a2/d3/37cada7ae803bfcc3ad05d2aa12b2d7fabd3a6c23f0441346b226d3ed543/sse_starlette-4.0.4.tar.gz"
+    sha256 "bad1511af5b5033d067df6d9d45d3bb5158e31439d269eb9f6fd4ddd8e40a288"
   end
 
   resource "starlette" do
