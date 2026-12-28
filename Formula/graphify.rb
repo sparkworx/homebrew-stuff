@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/77/92/e5fe91a89e4ea5a422868e107f7ab1b34d19cc6ca232cdf4a6f0faab1dfa/graphifyy-0.9.134.tar.gz"
-  sha256 "f2421133ae9a60a57013213501a0ea0f72da9791052446652ab3948b9660e8e5"
+  url "https://files.pythonhosted.org/packages/fc/1d/a569f788134ac384f87414c895466e03828ed8c658aebb7c299bfd8478ae/graphifyy-0.9.137.tar.gz"
+  sha256 "0492f3ddc3b1683611dfe41f7c6d1254a72fac251c4f7bb0d9b17e32f7c7f530"
   license "MIT"
 
   livecheck do
@@ -21,8 +21,8 @@ class Graphify < Formula
   depends_on "python@3.14"
 
   resource "annotated-types" do
-    url "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz"
-    sha256 "13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7"
+    url "https://files.pythonhosted.org/packages/e6/03/54b10bdbc876e04212438dcc5701ed3f5baa5c4ad0ab0af981ffb2479754/annotated_types-0.9.0.tar.gz"
+    sha256 "11f17b0eb9a5cfd57c449c85cc6e642cd0f741ed77b0f9edd66b90d1b693aeb4"
   end
 
   resource "anthropic" do
@@ -102,13 +102,13 @@ class Graphify < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/b0/7d/326e14a6cefea596280dabd176cdd5c3dc81eb26e5df68105b74c6015661/httpcore2-2.18.2.tar.gz"
-    sha256 "a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d"
+    url "https://files.pythonhosted.org/packages/da/9a/50587607177dc0b4e9dbbae00aa0d91d5a5cbbe6a8e3b1c07e83c6f63592/httpcore2-2.18.3.tar.gz"
+    sha256 "2858fe01d639a391f488c05ae5b25bf1dbda68a61ae334ec39eada14c47a16b4"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/87/14/df83a1a4c537d28c33ad5aaa023e3bfb8d30ba362b11786c13e3424dcf82/httpx2-2.18.2.tar.gz"
-    sha256 "2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db"
+    url "https://files.pythonhosted.org/packages/a3/e2/f52fcca84fc1aa4d298ab59933cd1de05ec31554d13a6a1d16b1f232056b/httpx2-2.18.3.tar.gz"
+    sha256 "be9122026a4477fca06babfa5f6f328e8c65049b40b3bd8544cf2b9cf7d3c1a0"
   end
 
   resource "idna" do
@@ -202,8 +202,8 @@ class Graphify < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/45/5d/783e6da8ba6a5b944434423fd853e1eef4ab5bcd645dc8b14db6e2d45ec5/regex-2026.12.28.tar.gz"
-    sha256 "41f106140bdecc9b7bda70c0cfd6ea45e3295ce283e45ca1e4b80788836841cf"
+    url "https://files.pythonhosted.org/packages/be/04/1620d9acec2b464f5d717e317d08536d5066dc925f674cefeec1d537bc63/regex-2026.12.31.tar.gz"
+    sha256 "b6ff5c559a38a51b30680c00c267e80c79ab358ab81efb012ed6f58d4ae6e8a4"
   end
 
   resource "requests" do
@@ -222,8 +222,8 @@ class Graphify < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/a2/d3/37cada7ae803bfcc3ad05d2aa12b2d7fabd3a6c23f0441346b226d3ed543/sse_starlette-4.0.4.tar.gz"
-    sha256 "bad1511af5b5033d067df6d9d45d3bb5158e31439d269eb9f6fd4ddd8e40a288"
+    url "https://files.pythonhosted.org/packages/78/4b/365ff3ce41d855993c3d8df8e1f1961810464cc68716a322408f39777b92/sse_starlette-5.0.0.tar.gz"
+    sha256 "de880ef8eb8e4385ef5eac4f45a6a017096635e50a18853d4b14cbf8de205695"
   end
 
   resource "starlette" do
@@ -1089,7 +1089,7 @@ class Graphify < Formula
   end
 
   resource "tree-sitter-swift" do
-    version "0.7.4"
+    version "0.7.6"
     livecheck do
       url "https://pypi.org/pypi/tree-sitter-swift/json"
       strategy :json do |json|
@@ -1099,22 +1099,22 @@ class Graphify < Formula
 
     on_macos do
       on_arm do
-        url "https://files.pythonhosted.org/packages/3d/94/ae2a4abb3f240b613635507e83893ad192bbc58074f811eeec65dba38ab6/tree_sitter_swift-0.7.4-cp38-abi3-macosx_11_0_arm64.whl"
-        sha256 "62ce592607fa532687a2d4656a90db2f04cbc197e34077038bca2e47073b6db7"
+        url "https://files.pythonhosted.org/packages/8b/09/e0be5f183e2f600d8e2ac9c21ac34fa88f60af61aff8fd98fd15efae2d12/tree_sitter_swift-0.7.6-cp38-abi3-macosx_11_0_arm64.whl"
+        sha256 "8608093accd119d2ea6be569fe2cb10c342dfc2f68baddabfb6889b0ea93866d"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/5d/99/13ce6e8b5ed496fff03a8d04e34d7dd75f60166bea50c435da4a84ddb0f7/tree_sitter_swift-0.7.4-cp38-abi3-macosx_10_9_x86_64.whl"
-        sha256 "e76bc562815bbeb4a6504a9fac6699ffc2b779ef55e12ea863f6a3f8fa0dfee6"
+        url "https://files.pythonhosted.org/packages/c1/d8/ed7d4a2f396d8bd7477f22c6af24623ef3c94029337b1745e5548ac3df10/tree_sitter_swift-0.7.6-cp38-abi3-macosx_10_9_x86_64.whl"
+        sha256 "94603803f83c0f1b2189b6d0066fed3f11759068ac6ce4c75acc335468f2919e"
       end
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/e8/11/b5a3c0a3bf1bdf64dbaa0ebd71c1cfeff22aa13899443674175c76fdb500/tree_sitter_swift-0.7.4-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
-        sha256 "f54606c229c32ba130fbb005cbfb99e50ccfa0023ab9d1ffd45850515c893a7b"
+        url "https://files.pythonhosted.org/packages/d8/71/2c16fbe8f81f0c7a01feccd8e048dc3013d197d21d1f911ed0b57839fca3/tree_sitter_swift-0.7.6-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+        sha256 "5353f700b40600a79f3f6b51a8e1493d51ecaaf38bdfac939ecba169c687142c"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/9c/d1/05bcef72968411fefb7d6a0a2ccfb5bb3d248600949fe01fb80c6c3db57a/tree_sitter_swift-0.7.4-cp38-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
-        sha256 "d11d15a479d7d3b14c7fc526b4daab107995feca5752936fec5c60cc7fa6fe4d"
+        url "https://files.pythonhosted.org/packages/17/5b/6593e3ec24882a1211465c2a83c9455d434e471db7ee5bd53ffcf4abc98a/tree_sitter_swift-0.7.6-cp38-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+        sha256 "3bbfd50fcb0959a34a20b15eded8312a0d8d66c337bc3cac90fbff3ed99492da"
       end
     end
   end
