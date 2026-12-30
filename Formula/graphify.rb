@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/fc/1d/a569f788134ac384f87414c895466e03828ed8c658aebb7c299bfd8478ae/graphifyy-0.9.137.tar.gz"
-  sha256 "0492f3ddc3b1683611dfe41f7c6d1254a72fac251c4f7bb0d9b17e32f7c7f530"
+  url "https://files.pythonhosted.org/packages/5a/4a/fbfa589080acb65dfd26724bf5f142f2d17c7620e4508e6f6f93f11ce35f/graphifyy-0.9.138.tar.gz"
+  sha256 "333264daaa726ad95a01fd806bf48b0ab29f255d4674e9b5f51f159e786b36f5"
   license "MIT"
 
   livecheck do
@@ -31,8 +31,8 @@ class Graphify < Formula
   end
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "attrs" do
@@ -102,13 +102,13 @@ class Graphify < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/da/9a/50587607177dc0b4e9dbbae00aa0d91d5a5cbbe6a8e3b1c07e83c6f63592/httpcore2-2.18.3.tar.gz"
-    sha256 "2858fe01d639a391f488c05ae5b25bf1dbda68a61ae334ec39eada14c47a16b4"
+    url "https://files.pythonhosted.org/packages/ee/c4/98a56d2345696b70ce89f794e630dffbeb5629e2aa0387f6ee8974c52f0b/httpcore2-2.18.4.tar.gz"
+    sha256 "f8f285fb4c43aa6225502cedc15e12f0f92f1e1db336299f0e2992df9a925458"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/a3/e2/f52fcca84fc1aa4d298ab59933cd1de05ec31554d13a6a1d16b1f232056b/httpx2-2.18.3.tar.gz"
-    sha256 "be9122026a4477fca06babfa5f6f328e8c65049b40b3bd8544cf2b9cf7d3c1a0"
+    url "https://files.pythonhosted.org/packages/11/98/fa05686ed01cbdae6f85d6bc92448f8c432821096a525763716713825c5a/httpx2-2.18.4.tar.gz"
+    sha256 "7004a5b106745b48a99065df79d62b7718a5ae8808e50ed2dfc11b0609972e19"
   end
 
   resource "idna" do
@@ -147,8 +147,8 @@ class Graphify < Formula
   end
 
   resource "numpy" do
-    url "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz"
-    sha256 "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf"
+    url "https://files.pythonhosted.org/packages/fd/66/434d5e79011b6858131da5fe68ec436187e4524c5448d8b070ecfa4b7088/numpy-2.6.0.tar.gz"
+    sha256 "6fcc9ec1756182441386a98badcdda90f3f4146b80732bbb8dd0f46e2e5ac42f"
   end
 
   resource "openai" do
@@ -202,8 +202,8 @@ class Graphify < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/be/04/1620d9acec2b464f5d717e317d08536d5066dc925f674cefeec1d537bc63/regex-2026.12.31.tar.gz"
-    sha256 "b6ff5c559a38a51b30680c00c267e80c79ab358ab81efb012ed6f58d4ae6e8a4"
+    url "https://files.pythonhosted.org/packages/8a/28/dc7ff121ba8bd1735a0f812d084a2dc39fcb58c4b1b5ddb485b7c5b52a8a/regex-2026.12.32.tar.gz"
+    sha256 "cfbc5e9c225da35b048d3db929e2ab554489b734e481310fe60df1b56b91ab86"
   end
 
   resource "requests" do
@@ -222,8 +222,8 @@ class Graphify < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/78/4b/365ff3ce41d855993c3d8df8e1f1961810464cc68716a322408f39777b92/sse_starlette-5.0.0.tar.gz"
-    sha256 "de880ef8eb8e4385ef5eac4f45a6a017096635e50a18853d4b14cbf8de205695"
+    url "https://files.pythonhosted.org/packages/36/52/46ebdd901cbd91ff03a000a10ab632d2b97a57aff59c712e981f23f24ee8/sse_starlette-5.0.1.tar.gz"
+    sha256 "78e5b6f2924cc1a2879421048b418fad44e67ed3a099f27154a2ba3628976990"
   end
 
   resource "starlette" do
@@ -531,7 +531,7 @@ class Graphify < Formula
   end
 
   resource "tree-sitter-hcl" do
-    version "1.2.0"
+    version "2.0.0"
     livecheck do
       url "https://pypi.org/pypi/tree-sitter-hcl/json"
       strategy :json do |json|
@@ -541,22 +541,22 @@ class Graphify < Formula
 
     on_macos do
       on_arm do
-        url "https://files.pythonhosted.org/packages/8e/8b/7618448cde58ca6fbefcf210ef98d7c4bd7d2b54b3e3d5cddd947c804a18/tree_sitter_hcl-1.2.0-cp310-abi3-macosx_11_0_arm64.whl"
-        sha256 "03678762e8b78d717187848edebed95e4c31a54e14f24dec97555f47fb440e28"
+        url "https://files.pythonhosted.org/packages/fc/23/9c4727b88185d428891ec7e4c14dd7ba6aadaa58e496e63eb12d0d44ed8c/tree_sitter_hcl-2.0.0-cp310-abi3-macosx_11_0_arm64.whl"
+        sha256 "7dccea384d4733b912740c2cdd5e9fdb3ee1ac76b013a90a6735c9fe5bb6b39a"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/77/34/7ccb58107ae0d38e0a8f05dedbd990780eb7d429f227725c15fee314cdcd/tree_sitter_hcl-1.2.0-cp310-abi3-macosx_10_9_x86_64.whl"
-        sha256 "9ae35084a3dc12272f941b424eadd8a44cf2e0e9345b020330cf8db6f67d3524"
+        url "https://files.pythonhosted.org/packages/9d/1b/470aa6f6f7600dde24d3ee37ca291dd37f91b36beb3aba084dcd005fa23d/tree_sitter_hcl-2.0.0-cp310-abi3-macosx_10_9_x86_64.whl"
+        sha256 "aafb000693b68f300537e9bd73e37098235c1ca187417f33f417b3fd51f301d5"
       end
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/12/35/b8f87fffb5527c85f5f292486e53f64963846b94cf3ea258f4b850480f18/tree_sitter_hcl-1.2.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
-        sha256 "d2e9f3cfb6694e33f5b880e74bed842398cbacd21024251e2ec90f19dee6a64d"
+        url "https://files.pythonhosted.org/packages/46/c3/8f77db6a12f6bd1bbd9fd5da8751d854e52d5b6da9ba9547ef0d0a223e6a/tree_sitter_hcl-2.0.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+        sha256 "f4ba0053853218ef65ea3dca128ebe6f1a1e9485aed4d543470a30c8fd4eb917"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/ee/0a/01bb627044d273e8e506edff8ab773e562ba447b5790b789f62e47a5e754/tree_sitter_hcl-1.2.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
-        sha256 "915763da6630610c2efb7afe13145f50feb8043732a74f9bae78811212578d3d"
+        url "https://files.pythonhosted.org/packages/81/37/b08e17888af5ae6dac04abe26eb5760d1a07b328a547435ed60dd9505b23/tree_sitter_hcl-2.0.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        sha256 "7f2c9f747f6b8777142493e82ca0ea83547eea609a3237aa1f366cbd6aedc660"
       end
     end
   end
@@ -686,7 +686,7 @@ class Graphify < Formula
   end
 
   resource "tree-sitter-kotlin" do
-    version "1.1.0"
+    version "1.2.0"
     livecheck do
       url "https://pypi.org/pypi/tree-sitter-kotlin/json"
       strategy :json do |json|
@@ -696,22 +696,22 @@ class Graphify < Formula
 
     on_macos do
       on_arm do
-        url "https://files.pythonhosted.org/packages/7d/20/66105b6e94d062440955d374e64d030c3173cf4f592f6a6a3c426b3c94d0/tree_sitter_kotlin-1.1.0-cp39-abi3-macosx_11_0_arm64.whl"
-        sha256 "910b41a580dae00d319e555075f3886a41386d1067931b14c7de504eeae3ae2a"
+        url "https://files.pythonhosted.org/packages/dd/51/57fcf266442c53ba96e7477941b8e6059798e5097d1f94487c973bf972b2/tree_sitter_kotlin-1.2.0-cp310-abi3-macosx_11_0_arm64.whl"
+        sha256 "3de5f2f83ba35a053f39e3c4cf8cba6c4e92f63b3665cc1462a98da4553e52ca"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/2c/a5/ce5a2ba7b97db8d90c89516674f5c46e2d41503e00dd743ba7aad4661097/tree_sitter_kotlin-1.1.0-cp39-abi3-macosx_10_9_x86_64.whl"
-        sha256 "6cca5ef06d090e8494ac1d9f0aac71ed32207d412766b5df7da00d94334181a2"
+        url "https://files.pythonhosted.org/packages/d0/0b/f77168c3157f356bac94cabd09609fb85e6c9434f9c196dcc823f33ca217/tree_sitter_kotlin-1.2.0-cp310-abi3-macosx_10_9_x86_64.whl"
+        sha256 "c32d2103c458a99708ed1989f8ef2dff5db17bc10d21e9e3de1cca405a1ac116"
       end
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/f7/4c/e1ef38fe412fa9851403fc75a653f2b69bbe1e11e2e7faf219631ebe7e4a/tree_sitter_kotlin-1.1.0-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
-        sha256 "906e5444ebb01db439cb3ad65913598a4ea957b0e068aa973265926a17eb00e0"
+        url "https://files.pythonhosted.org/packages/38/fd/c0cd80634cc0b2e99b3710b3c6e0ff7e9647b36674f13fc2118420cf765d/tree_sitter_kotlin-1.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+        sha256 "64089614acbc80f4079a0389110c163e47a7614b93cd279300075f399826d033"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/65/bd/0f3aac45eb88b6b3173ac9c23bc41d8865943cbbe1caaafc001cd1b73c90/tree_sitter_kotlin-1.1.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
-        sha256 "9a92afe24b634cf914c5812af0f5c53184b1c18bdf6ee5505c83afac81f6bf6c"
+        url "https://files.pythonhosted.org/packages/f5/2b/181ccd2cbfa1f1ec4adac9d56e16ff21393b3670a7ba5b6ff2b3ab5816e7/tree_sitter_kotlin-1.2.0-cp310-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+        sha256 "56905a4f85e6146f14b218c3bba3a59b13ea2b62f54e3d3769016968b3172c5a"
       end
     end
   end
