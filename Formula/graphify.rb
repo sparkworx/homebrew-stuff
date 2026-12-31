@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/5a/4a/fbfa589080acb65dfd26724bf5f142f2d17c7620e4508e6f6f93f11ce35f/graphifyy-0.9.138.tar.gz"
-  sha256 "333264daaa726ad95a01fd806bf48b0ab29f255d4674e9b5f51f159e786b36f5"
+  url "https://files.pythonhosted.org/packages/02/c8/287bb590ab7a9dca5459f516fe0f073e4658f9ea6c0a0d80a9524088af04/graphifyy-0.9.139.tar.gz"
+  sha256 "d70b735cb2033aef428848e989122ebec6accea01fb6d2d4c3a2e58424e0d6d6"
   license "MIT"
 
   livecheck do
@@ -152,8 +152,8 @@ class Graphify < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/b5/6e/ef3676470109552dd10d01c767ac68cb1cdcf8cef4c0ec08509b9920d43c/openai-3.76.1.tar.gz"
-    sha256 "04d08c01d7ed55cee7adb92476b4832f17f153e361acd8c7beb7f719cde89201"
+    url "https://files.pythonhosted.org/packages/67/5f/46570282996421bcfb641077943d1c8cb5b39abf9afe4d9a7ae792ae91af/openai-3.77.0.tar.gz"
+    sha256 "d3fe37f9ccab4603a33baa5e488223c18291def8bf9cd7ee37aa8c7524504cf5"
   end
 
   resource "opentelemetry-api" do
@@ -1089,7 +1089,7 @@ class Graphify < Formula
   end
 
   resource "tree-sitter-swift" do
-    version "0.7.6"
+    version "0.7.8"
     livecheck do
       url "https://pypi.org/pypi/tree-sitter-swift/json"
       strategy :json do |json|
@@ -1099,22 +1099,22 @@ class Graphify < Formula
 
     on_macos do
       on_arm do
-        url "https://files.pythonhosted.org/packages/8b/09/e0be5f183e2f600d8e2ac9c21ac34fa88f60af61aff8fd98fd15efae2d12/tree_sitter_swift-0.7.6-cp38-abi3-macosx_11_0_arm64.whl"
-        sha256 "8608093accd119d2ea6be569fe2cb10c342dfc2f68baddabfb6889b0ea93866d"
+        url "https://files.pythonhosted.org/packages/e1/03/0ed673b437dec8fb8cdcc464eb81fa0be527269c727f1b3ebd0a2e3496d1/tree_sitter_swift-0.7.8-cp38-abi3-macosx_11_0_arm64.whl"
+        sha256 "597a03de24caaf09c42ea2ef130022794c9b1d3e1076b58cd2378b7869280afc"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/c1/d8/ed7d4a2f396d8bd7477f22c6af24623ef3c94029337b1745e5548ac3df10/tree_sitter_swift-0.7.6-cp38-abi3-macosx_10_9_x86_64.whl"
-        sha256 "94603803f83c0f1b2189b6d0066fed3f11759068ac6ce4c75acc335468f2919e"
+        url "https://files.pythonhosted.org/packages/7d/76/7d2462a4b9f4737ecf77a2764229ff4400776f954d981dc58f4d4b525cbf/tree_sitter_swift-0.7.8-cp38-abi3-macosx_10_9_x86_64.whl"
+        sha256 "f13ed3113eb388e816c0810eaf46e657af35b3110ff653ed330f6acc35500982"
       end
     end
     on_linux do
       on_arm do
-        url "https://files.pythonhosted.org/packages/d8/71/2c16fbe8f81f0c7a01feccd8e048dc3013d197d21d1f911ed0b57839fca3/tree_sitter_swift-0.7.6-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
-        sha256 "5353f700b40600a79f3f6b51a8e1493d51ecaaf38bdfac939ecba169c687142c"
+        url "https://files.pythonhosted.org/packages/4e/fc/9ec38c9a39ba44fd13e7a83220eac5e8326baba484f34dd3afe4690551ce/tree_sitter_swift-0.7.8-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+        sha256 "0dab06dd92f5a5fcbf67ee02712dc0dc5e883059c1938616992a3abe78dc6cbf"
       end
       on_intel do
-        url "https://files.pythonhosted.org/packages/17/5b/6593e3ec24882a1211465c2a83c9455d434e471db7ee5bd53ffcf4abc98a/tree_sitter_swift-0.7.6-cp38-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
-        sha256 "3bbfd50fcb0959a34a20b15eded8312a0d8d66c337bc3cac90fbff3ed99492da"
+        url "https://files.pythonhosted.org/packages/0a/72/90664c675858b556a9bc35194313c7a237224c4d52aecfbe5d637726c1a0/tree_sitter_swift-0.7.8-cp38-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+        sha256 "04c5cfd38edb2f96a8e1d029890d36eb7c5f3e1a19804000f36996a764c1b239"
       end
     end
   end
