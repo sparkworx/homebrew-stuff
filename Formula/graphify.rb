@@ -3,8 +3,8 @@ class Graphify < Formula
 
   desc "Turn any folder of code or docs into a queryable knowledge graph"
   homepage "https://github.com/Graphify-Labs/graphify"
-  url "https://files.pythonhosted.org/packages/02/c8/287bb590ab7a9dca5459f516fe0f073e4658f9ea6c0a0d80a9524088af04/graphifyy-0.9.139.tar.gz"
-  sha256 "d70b735cb2033aef428848e989122ebec6accea01fb6d2d4c3a2e58424e0d6d6"
+  url "https://files.pythonhosted.org/packages/c3/c1/28cd7e27bb3df36f6ff95197a44fd9662680db47e0d7d9a3415f6f042d56/graphifyy-0.9.140.tar.gz"
+  sha256 "2335bbdeb51299e0bd48af51cab7b54e63201abbb79f3637fb0e216f68beccbb"
   license "MIT"
 
   livecheck do
@@ -36,8 +36,8 @@ class Graphify < Formula
   end
 
   resource "attrs" do
-    url "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz"
-    sha256 "d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32"
+    url "https://files.pythonhosted.org/packages/66/87/815d4a9039fe91f01dfdc85910dd6abf5ff54b2c31b81b90f7f68c8a0566/attrs-26.2.0.tar.gz"
+    sha256 "6e19876ece1d8bd5020d0b66478b4142e1e24ba33a98e56124f3fec104b5fcb2"
   end
 
   resource "certifi" do
@@ -162,8 +162,8 @@ class Graphify < Formula
   end
 
   resource "pycparser" do
-    url "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz"
-    sha256 "f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6"
+    url "https://files.pythonhosted.org/packages/e5/45/6c67c3414e4eab7d2ddb4f426084b57526e9f9795130afedd06ee6f3a316/pycparser-3.13.tar.gz"
+    sha256 "6a1b2214c736bc4a3b63775f12e9294dff7ce84665c25aa1110841aeba0515c3"
   end
 
   resource "pydantic" do
@@ -192,8 +192,8 @@ class Graphify < Formula
   end
 
   resource "rapidfuzz" do
-    url "https://files.pythonhosted.org/packages/6a/17/033148c9d1e6564ddd13b942ede94ce389ec21c6034bfcdcc4589e6d3b81/rapidfuzz-4.0.1.tar.gz"
-    sha256 "e8605966c19d216f498e28e8f52ff9f9446dfb2df75666869bf5a8140d50216a"
+    url "https://files.pythonhosted.org/packages/f3/73/a06ad5169538a621d7e3544606ed6c4b3c97698d52720311108476de8ff0/rapidfuzz-4.1.0.tar.gz"
+    sha256 "9dd5ae558538129b8808865af86d4d1d36d6e0882f55337ef30a7df8f9ad7f30"
   end
 
   resource "referencing" do
@@ -202,8 +202,8 @@ class Graphify < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/8a/28/dc7ff121ba8bd1735a0f812d084a2dc39fcb58c4b1b5ddb485b7c5b52a8a/regex-2026.12.32.tar.gz"
-    sha256 "cfbc5e9c225da35b048d3db929e2ab554489b734e481310fe60df1b56b91ab86"
+    url "https://files.pythonhosted.org/packages/47/6f/d7ff86dbd0df2fe08de0fbee53d3256e9c8df1e1a84dad672041de3c9fc8/regex-2027.1.1.tar.gz"
+    sha256 "fc52c2e59c571e48a02dea02f6e9f28cc4e0a07eac92d007789a02da817e0772"
   end
 
   resource "requests" do
